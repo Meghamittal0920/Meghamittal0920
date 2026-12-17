@@ -5,29 +5,32 @@
 
 <br/><br/>
 
-<img src="./assets/stages/stage-01.svg" width="100%" alt="Stage 01: Player select"/>
-<img src="./assets/player-card.svg" width="100%" alt="Player card: Megha Mittal, Frontend Developer at Wiley, Noida. Skins: anime, real, ASCII."/>
+## About me
+
+<img src="./assets/player-card.svg" width="100%" alt="About me: Megha Mittal, Frontend Developer at Wiley, Noida. I turn ideas into delightful web experiences."/>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-02.svg" width="100%" alt="Stage 02: Cutscene"/>
-<img src="./assets/cutscene.webp" width="100%" alt="Cutscene: Megha writes her name in light on a glass board, then waves"/>
+<img src="./assets/cutscene.webp" width="100%" alt="Megha writes her name in light on a glass board, then waves"/>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-03.svg" width="100%" alt="Stage 03: Boss stage, ASCII"/>
-<a href="https://github.com/Meghamittal0920/itachi"><img src="./assets/stage-itachi-ascii.svg" width="100%" alt="Itachi rendered in animated ASCII: eyes open, sharingan ignites, crows scatter"/></a>
+## Me, in ASCII
 
-<sub>Frames from my <a href="https://github.com/Meghamittal0920/itachi">itachi</a> project, re-drawn as ASCII text characters. No video, no GIF: just text inside an SVG.</sub>
+<img src="./assets/me-ascii.svg" width="100%" alt="Megha in animated ASCII art: she writes her name in glowing letters, then flashes a peace sign"/>
+
+<sub>The video above, re-drawn frame by frame as text characters. No video, no GIF: just text inside an SVG.</sub>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-04.svg" width="100%" alt="Stage 04: Skill tree"/>
+## Skills
+
 <img src="./assets/skill-tree.svg" width="100%" alt="Skill tree. Frontend: HTML, CSS, JavaScript, React, TypeScript, Tailwind, Next.js. Motion and 3D: GSAP, Three.js, Canvas, ASCII art, Figma. Data and cloud: SQL, SAP, Firebase, Azure, GitHub, VS Code."/>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-05.svg" width="100%" alt="Stage 05: Level select"/>
+
+## Projects
 
 <a href="https://github.com/Meghamittal0920/itachi"><img src="./assets/carts/itachi.svg" width="32%" alt="Itachi"/></a>
 <a href="https://github.com/Meghamittal0920/Naruto-SageMode"><img src="./assets/carts/naruto-sagemode.svg" width="32%" alt="Naruto Sage Mode"/></a>
@@ -42,21 +45,24 @@
 <a href="https://github.com/Meghamittal0920/Madara"><img src="./assets/carts/madara.svg" width="32%" alt="Madara"/></a>
 <a href="https://github.com/Meghamittal0920/pikachu"><img src="./assets/carts/pikachu.svg" width="32%" alt="Pikachu"/></a>
 
-<sub>Click a cartridge to play. <a href="https://github.com/Meghamittal0920?tab=repositories">See all 40 worlds →</a></sub>
+<sub>Click a project to open it. <a href="https://github.com/Meghamittal0920?tab=repositories">See all 40 repos →</a></sub>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-06.svg" width="100%" alt="Stage 06: Trophy room"/>
+## Achievements
+
 <img src="./assets/achievements.svg" width="100%" alt="Achievements: 191 stars on itachi, 670 stars total, 531 followers, 271 forks, 27 anime worlds, 40 repos, Frontend Developer at Wiley, on GitHub since 2022"/>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-07.svg" width="100%" alt="Stage 07: Talk to NPC"/>
+## What I'm up to
+
 <img src="./assets/dialog.svg" width="100%" alt="Megha: Hi traveler! I'm a Frontend Developer at Wiley. I don't watch anime, I code it. Daily quests: code, build, test, deploy, repeat."/>
 
 <br/><br/>
 
-<img src="./assets/stages/stage-08.svg" width="100%" alt="Stage 08: Contribution arena"/>
+## Contributions
+
 <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution city"/>
 <img src="https://raw.githubusercontent.com/Meghamittal0920/Meghamittal0920/output/github-snake-pink.svg" width="100%" alt="Snake eating my contribution graph"/>
 
@@ -64,7 +70,8 @@
 
 <br/><br/>
 
-<img src="./assets/stages/stage-09.svg" width="100%" alt="Stage 09: Save point"/>
+## Contact
+
 <img src="./assets/save-point.svg" width="100%" alt="Save point: let's build something together"/>
 
 <a href="mailto:meghamittal563@gmail.com"><img src="https://img.shields.io/badge/Email-ff5fa2?style=for-the-badge&logo=gmail&logoColor=0a0a0f" alt="Email"/></a>
@@ -87,8 +94,8 @@ Everything above is an animated SVG: CSS keyframes and SMIL, with fonts and imag
 | Piece | Trick |
 |---|---|
 | Chalkboard | Name glyphs turned into paths, drawn stroke by stroke, with a chalk-grain SVG filter |
-| ASCII boss stage | 58 frames from the itachi project turned into text, with edge-aware characters and red sharingan runs |
-| ASCII skin | Each character coloured by a 20-colour palette from my avatar |
+| ASCII me | 50 frames of my video turned into text, with edge-aware characters and the glowing name in cyan |
+| ASCII portrait | Each character coloured by a 20-colour palette from my avatar, with a jitter and glitch loop |
 | Skill tree, trophies, dialog | React Bits-style effects (count-up, decrypted text, shiny text, aurora) rebuilt in pure SVG |
 | Cartridges | Each one is its own SVG inside a link, so every project is clickable |
 
