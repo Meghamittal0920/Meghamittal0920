@@ -17,9 +17,9 @@
 
 ## Me, in ASCII
 
-<img src="./assets/me-ascii.svg" width="100%" alt="Megha in animated ASCII art: she writes her name in glowing letters, then flashes a peace sign"/>
+<img src="./assets/me-ascii.svg" width="100%" alt="Megha in animated colour ASCII art: hair blowing, blinking, pointing at her skills HTML, CSS, JS, React, SQL and SAP"/>
 
-<sub>The video above, re-drawn frame by frame as text characters. No video, no GIF: just text inside an SVG.</sub>
+<sub>Every pixel here is a coloured text character: the hair blows, she blinks and breathes. No video, no GIF: just text inside an SVG.</sub>
 
 <br/><br/>
 
@@ -94,7 +94,7 @@ Everything above is an animated SVG: CSS keyframes and SMIL, with fonts and imag
 | Piece | Trick |
 |---|---|
 | Chalkboard | Name glyphs turned into paths, drawn stroke by stroke, with a chalk-grain SVG filter |
-| ASCII me | 50 frames of my video turned into text, with edge-aware characters and the glowing name in cyan |
+| ASCII me | My avatar in colour ASCII, with hair-in-the-wind, breathing and a blink baked into 12 frames |
 | ASCII portrait | Each character coloured by a 20-colour palette from my avatar, with a jitter and glitch loop |
 | Skill tree, trophies, dialog | React Bits-style effects (count-up, decrypted text, shiny text, aurora) rebuilt in pure SVG |
 | Cartridges | Each one is its own SVG inside a link, so every project is clickable |
